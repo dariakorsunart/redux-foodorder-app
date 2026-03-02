@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/redux-foodorder-app/static/css/main.7b30fe28.css",
+    "main.js": "/redux-foodorder-app/static/js/main.6aaecb3d.js",
+    "static/js/453.a68b09b6.chunk.js": "/redux-foodorder-app/static/js/453.a68b09b6.chunk.js",
+    "index.html": "/redux-foodorder-app/index.html",
+    "main.7b30fe28.css.map": "/redux-foodorder-app/static/css/main.7b30fe28.css.map",
+    "main.6aaecb3d.js.map": "/redux-foodorder-app/static/js/main.6aaecb3d.js.map",
+    "453.a68b09b6.chunk.js.map": "/redux-foodorder-app/static/js/453.a68b09b6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7b30fe28.css",
+    "static/js/main.6aaecb3d.js"
+  ]
+}
